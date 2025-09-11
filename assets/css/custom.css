@@ -1,0 +1,28 @@
+/*
+Custom CSS for TemplateMo 561 Purple Buzz
+
+https://templatemo.com/tm-561-purple-buzz
+
+*/
+
+.icon-photo {
+  width: 32px;   /* similar size as bx-sm */
+  height: auto;
+  vertical-align: middle;
+  margin-bottom: 5px;
+}
+
+.hover-scale {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.hover-scale:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Example: change background and text color of active tab */
+.navbar-nav .nav-link.active {
+    background-color: #531607; /* Primary color */
+    color: #fff !important;    /* White text */
+    border-color: #531607;     /* Optional: match border */
+}
