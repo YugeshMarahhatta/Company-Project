@@ -26,3 +26,15 @@ https://templatemo.com/tm-561-purple-buzz
     color: #fff !important;    /* White text */
     border-color: #531607;     /* Optional: match border */
 }
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 5%;               /* clickable area */
+    z-index: 10;             /* make sure it’s above content */
+}
+
+.carousel-control-next i,
+.carousel-control-prev i {
+    font-size: 2.5rem;
+    color: #531607;          /* your theme color */
+}
